@@ -1,0 +1,6 @@
+{
+  "name": "ChromaCut",
+  "description": "AI-powered background removal tool for short videos and GIFs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
